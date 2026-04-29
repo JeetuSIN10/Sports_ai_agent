@@ -1,0 +1,103 @@
+{
+  "sport_name": "Tennis",
+  "generated_at": "2026-05-20T14:30:00Z",
+  "status": "complete",
+  "data_sources_note": "Compiled from historical archives, international federation records, and professional tour data including ITF, ATP, and WTA sources.",
+  "origin_history": {
+    "heading": "🏛️ ORIGIN & HISTORY",
+    "invention_timeline": [
+      "The modern game was officially introduced by Major Walter Clopton Wingfield in 1873, who published the first book of rules and patented the game as 'Sphairistikè' in 1874.",
+      "The first Wimbledon tournament was organized in 1877, serving as the critical milestone that standardized the rules, net height, and court dimensions used today.",
+      "The sport's ancient roots are traced to 12th-century France, where monks played 'jeu de paume' (game of the palm) in monasteries, hitting balls with bare hands across indoor courts."
+    ],
+    "historical_evolution": [
+      "In the 16th century, the transition from hand-striking to the use of rackets was established to hit the ball, marking the shift toward the modern mechanical style of play.",
+      "The scoring system of 15, 30, and 40 was standardized during the inaugural 1877 Wimbledon championships to create a consistent model for international competition.",
+      "The International Lawn Tennis Federation (ILTF) was founded on March 1, 1913, in Paris by 15 founding nations to unify the sport's global structure and rules."
+    ]
+  },
+  "rules_gameplay": {
+    "heading": "📜 RULES & GAMEPLAY",
+    "objective_and_scoring": [
+      "The primary objective is to hit the ball over the net into the opponent's court such that they cannot return it within the boundaries after a maximum of one bounce.",
+      "Scoring follows a sequence of 15, 30, 40, and Game; a player must win at least four points to win a game and six games to win a set, provided there is a two-game lead.",
+      "In professional matches, players compete in either singles (one-on-one) or doubles (two-on-two), with the latter utilizing wider court alleys for play."
+    ],
+    "match_structure": [
+      "A typical best-of-three set match on clay courts averages approximately 90 minutes, though duration varies significantly based on player parity.",
+      "Service alternates between players or teams every game; in doubles, partners alternate service games, and receivers must declare their side (deuce or ad) for the duration of the set.",
+      "Wheelchair tennis modifications allow for a maximum of two bounces before a player must return the ball, compared to the single bounce allowed in standard play."
+    ],
+    "infractions_foul_system": [
+      "A 'double foul' (double fault) occurs when a server fails both service attempts, resulting in the loss of the point to the receiver.",
+      "Umpires hold the authority to overrule player calls on 'Matter of Law' or 'Matter of Fact' if they clearly observe a mistake, provided the overrule is made immediately.",
+      "Foot faults and service constraints are strictly monitored, where the server must launch the point from behind the baseline and within the center mark and sideline."
+    ]
+  },
+  "equipment_venue": {
+    "heading": "🏟️ EQUIPMENT & VENUE",
+    "field_dimensions": [
+      "The standard rectangular court measures 78 feet (23.77m) in length for all professional matches.",
+      "Court width is set at 27 feet (8.23m) for singles matches and expands to 36 feet (10.97m) for doubles matches via the addition of 4.5-foot side alleys.",
+      "The net is suspended at a height of 42 inches (1.07m) at the posts and must be exactly 36 inches (0.91m) high at the center."
+    ],
+    "essential_equipment": [
+      "Professional rackets (Midplus) typically measure 27 to 27.5 inches in length and weigh between 9 and 11 ounces (255-312g).",
+      "Tennis balls are pressurized spheres with a diameter of approximately 6.86 cm and a weight of roughly 59.4 grams.",
+      "Developmental 'Color Ball' systems use Red, Orange, and Green balls which are designed to bounce lower and move slower for training purposes."
+    ],
+    "protective_gear": [
+      "Mandatory sun protection for outdoor play includes high-SPF sunscreen, sun visors, or hats to mitigate intense heat on dark-colored court surfaces.",
+      "Specialized tennis footwear is required to provide lateral support for frequent side-to-side movements and to prevent damage to court surfaces."
+    ]
+  },
+  "governing_bodies": {
+    "heading": "🏛️ GOVERNING BODIES",
+    "international_federation": [
+      "The International Tennis Federation (ITF), originally founded as the International Lawn Tennis Federation (ILTF) on March 1, 1913, serves as the world governing body.",
+      "The ITF currently oversees 213 member nations and is responsible for the long-term growth, sustainability, and rule-making of the sport globally."
+    ],
+    "major_regional_bodies": [
+      "The Association of Tennis Professionals (ATP) governs the men's professional circuit, while the Women's Tennis Association (WTA) manages the women's professional tour.",
+      "National associations, such as the United States Tennis Association (USTA) and the French Tennis Federation, manage domestic development and major Grand Slam events."
+    ]
+  },
+  "tournaments": {
+    "heading": "🏆 TOURNAMENTS",
+    "pinnacle_events": [
+      "The 'Grand Slam' consists of the four most prestigious annual tournaments: the Australian Open (January), French Open/Roland Garros (May/June), Wimbledon (July), and the US Open (August/September).",
+      "Tennis is a featured Olympic sport, with the 2024 and 2026 cycles including elite international competition for both singles and doubles formats."
+    ],
+    "top_domestic_leagues": [
+      "The ATP Finals and WTA Finals represent the season-ending championships featuring only the top 8 ranked qualifiers in the world.",
+      "The Hologic WTA Tour and ATP Tour include various tiers of competition, such as the WTA 1000, 500, and 250 events held globally in cities like Toronto, Washington D.C., and Prague."
+    ]
+  },
+  "athletes": {
+    "heading": "🌟 ATHLETES & LEGENDS",
+    "all_time_legends": [
+      "Novak Djokovic (Serbia) holds the record for the most men's Grand Slam singles titles (24) and the record for most weeks ranked as World No. 1 (422+).",
+      "Rafael Nadal (Spain), known as the 'King of Clay,' secured 22 Grand Slam titles, including a record 14 championships at Roland Garros before his 2024 retirement.",
+      "Serena Williams (USA) and Steffi Graf (Germany) are among the greatest female players, with 23 and 22 Open Era Grand Slam titles respectively.",
+      "Roger Federer (Switzerland) retired with 20 Grand Slam titles and is credited with an indelible impact on the sport's global popularity."
+    ],
+    "current_superstars": [
+      "Carlos Alcaraz and Jannik Sinner represent the new generation of men's champions, both having secured major titles and top world rankings by 2024-2025.",
+      "Iga Swiatek (Poland) dominates the women's circuit as a multi-time Grand Slam winner and consistent World No. 1.",
+      "Active top-tier competitors include Daniil Medvedev, Alexander Zverev, and Taylor Fritz, who consistently feature in the final stages of ATP 1000 and Grand Slam events."
+    ]
+  },
+  "impact": {
+    "heading": "🌍 POPULARITY & ECONOMY",
+    "fan_base_and_regions": [
+      "Tennis has an estimated global fan base of over 1 billion people, ranking as the 4th most popular sport in the world.",
+      "Approximately 87 million people play tennis annually, with China hosting the second-largest population of players at nearly 20 million.",
+      "The sport maintains a balanced demographic profile, with 47% of fans under the age of 35 and a gender split of 54% male and 46% female."
+    ],
+    "economic_impact": [
+      "North America is the dominant commercial market, accounting for over 30% of the sport's total global revenue as of 2021.",
+      "The sport has expanded into digital markets through e-sports and virtual tennis leagues to attract younger audiences and create new commercialization opportunities.",
+      "Broadcasting rights for major tournaments like Wimbledon and the US Open serve as primary revenue drivers, facilitating the sport's billion-dollar economic scale."
+    ]
+  }
+}
