@@ -1,0 +1,120 @@
+{
+  "sport_name": "Football",
+  "generated_at": "2026-05-22T14:30:00Z",
+  "status": "partial",
+  "data_sources_note": "Comprehensive report synthesized from historical archives, international federation records, and professional league data spanning Association and American Football variants.",
+  "origin_history": {
+    "heading": "🏛️ ORIGIN & HISTORY",
+    "invention_timeline": [
+      "The modern codification of association football began in 1863 with the founding of The Football Association (FA) in England, establishing the first formal set of rules.",
+      "Ancient precursors include the Chinese game of Cuju (3rd–2nd Century BC), the Japanese Kemari (7th Century AD), and 'Mob football' played in England during the 12th Century.",
+      "American football's distinct origin is linked to 1823, when William Webb Ellis reportedly picked up the ball and ran during a match at Rugby School, leading to the development of gridiron variants in the United States.",
+      "The first official club match in South America was held in 1891 as part of an Amateur Argentine League competition, followed by the founding of the Argentine Football Association in 1893."
+    ],
+    "historical_evolution": [
+      "The 'Cambridge Rules' established in 1848 provided an early standard that helped distinguish football from rugby by emphasizing kicking over carrying the ball.",
+      "Significant rule milestones include the introduction of the penalty kick in 1891 to address fouls near the goal area.",
+      "The sport transitioned from violent medieval 'folk football' to a highly commercialized global industry, with the term 'football' first documented in England in 1409.",
+      "International expansion led to the founding of the first Asian football association in Singapore in 1897 and the establishment of FIFA in 1904 to oversee global competition."
+    ]
+  },
+  "rules_gameplay": {
+    "heading": "📜 RULES & GAMEPLAY",
+    "objective_and_scoring": [
+      "In association football, the objective is to maneuver the ball into the opposing goal; scoring is counted in single increments (goals).",
+      "American football scoring includes Touchdowns (6 points), Field Goals (3 points), Safeties (2 points), Two-Point Conversions (2 points), and Extra Points (1 point).",
+      "American football offenses are governed by a 'Downs System,' where they must gain 10 yards within four downs to maintain possession.",
+      "Unfair acts, such as hiding the ball under a jersey or unfair deception of an imminent snap, are prohibited to maintain the integrity of the game."
+    ],
+    "match_structure": [
+      "Association football matches consist of 90 minutes of play, divided into two 45-minute halves with a 15-minute halftime interval.",
+      "American football games last 60 minutes, divided into four 15-minute quarters, though total broadcast time averages approximately three hours due to frequent stoppages.",
+      "Both major variants of the sport are played with 11 players per team on the field at any given time.",
+      "In association football, 'stoppage time' is added at the end of each half to compensate for time lost due to injuries or substitutions."
+    ],
+    "infractions_foul_system": [
+      "Disciplinary actions in association football include the use of a penalty kick for specific fouls committed within the penalty area.",
+      "American football penalizes teams for having more than 11 players in formation for more than three seconds or if a snap is imminent with extra players.",
+      "Specific rules for player safety are enforced to prevent dangerous play, with officials using signals to indicate violations occurring pre-snap or during play.",
+      "Overtime rules are typically applied if the score is tied at the end of regulation play, though specific formats vary by league and level."
+    ]
+  },
+  "equipment_venue": {
+    "heading": "🏟️ EQUIPMENT & VENUE",
+    "field_dimensions": [
+      "Standard 11-a-side association football pitches range from 90–120m in length and 45–90m in width, with international matches standardized at 105 x 68m.",
+      "American football fields are rectangular, measuring 120 yards (109.75m) in total length and 53.3 yards (48.8m) in width, including 10-yard deep end zones.",
+      "The association football center circle has a radius of 9.15m, and the penalty spot is positioned exactly 11m from the goal line.",
+      "NFL hash marks are spaced 18 feet 6 inches apart, whereas college football hash marks are 40 feet apart."
+    ],
+    "essential_equipment": [
+      "Professional American footballs measure approximately 11 to 11.25 inches in length, with a long circumference of 28 inches and a short circumference of 21 inches.",
+      "Association football field markings are required to be made with white turf lines exactly 12cm wide.",
+      "American football field equipment includes directional arrows next to yard numbers and hash marks measuring 24 inches in length.",
+      "Protective field covers for professional venues are often made from 10-ounce vinyl-coated polyester to ensure player safety and surface integrity."
+    ],
+    "protective_gear": [
+      "Data not available in current sources regarding specific mandatory lists of player-worn protective gear for association football.",
+      "Rules for player safety are cited as a core component of the official rulebook, though specific equipment specifications like helmets or pads are not detailed in the provided text."
+    ]
+  },
+  "governing_bodies": {
+    "heading": "🏛️ GOVERNING BODIES",
+    "international_federation": [
+      "The Fédération Internationale de Football Association (FIFA) was founded on May 21, 1904, in Paris and is currently headquartered in Zurich, Switzerland.",
+      "The International Federation of American Football (IFAF) serves as the international governing body for the American variant of the sport.",
+      "FIFA was established by seven founding member associations: Belgium, Denmark, France, the Netherlands, Spain, Sweden, and Switzerland.",
+      "FIFA is a self-regulatory body governed by Swiss law, comprising a Congress, Executive Committee, and General Secretariat."
+    ],
+    "major_regional_bodies": [
+      "The Argentine Football Association, founded in 1893, was the first football association established in South America.",
+      "The Football Association of Singapore, founded in 1897, represents the earliest established association in Asia.",
+      "Regional confederations oversee major continental tournaments such as the European Championship and Copa América."
+    ]
+  },
+  "tournaments": {
+    "heading": "🏆 TOURNAMENTS",
+    "pinnacle_events": [
+      "The FIFA World Cup is the pinnacle of association football, recognized as the most popular sporting event globally with 91% general awareness.",
+      "The FIFA Women's World Cup was first held in 1991 in China and has seen significant growth, with entrants doubling between 1991 and 2007.",
+      "Men's association football has been included in every Summer Olympic Games since 1900, with the exceptions of 1896 and 1932.",
+      "The Super Bowl serves as the premier championship event for American football, carrying significant economic impact for host communities."
+    ],
+    "top_domestic_leagues": [
+      "Top-tier professional association football leagues include the English Premier League, Spanish LaLiga, Italian Serie A, German Bundesliga, and French Ligue 1.",
+      "The UEFA Champions League is the premier club competition in Europe, featuring the highest market value teams globally.",
+      "Major American football competitions include the NFL (National Football League) and various levels of College Football.",
+      "Other notable leagues mentioned include the Mexican Liga BBVA MX and Major League Soccer (MLS) in the United States."
+    ]
+  },
+  "athletes": {
+    "heading": "🌟 ATHLETES & LEGENDS",
+    "all_time_legends": [
+      "Lionel Messi and Diego Maradona are widely regarded as the greatest association football players, with Messi achieving FIFA World Cup and Golden Ball honors.",
+      "Pelé, Johan Cruyff, Zinedine Zidane, and Franz Beckenbauer are classified as 'demigods' of the sport for their historical impact.",
+      "Tom Brady is cited as the premier all-time great in American football, frequently ranking No. 1 in the NFL Top 100 and holding multiple Super Bowl titles.",
+      "Joe Montana, known as 'Joe Cool,' was a four-time Super Bowl winner and the first three-time Super Bowl MVP before the modern era.",
+      "Jerry Rice is recognized as the all-time greatest player in NFL history according to historical rankings."
+    ],
+    "current_superstars": [
+      "Cristiano Ronaldo remains a dominant figure in the modern era, frequently compared to Messi in 'GOAT' debates.",
+      "Patrick Mahomes has emerged as a modern superstar in American football, ranking No. 1 on the NFL Top 100 in 2021 and 2023.",
+      "Lamar Jackson and Aaron Donald are highlighted as top-tier active players who have achieved the No. 1 ranking in professional player assessments.",
+      "Tyreek Hill is noted as a leading modern-era player in the NFL Top 100 rankings."
+    ]
+  },
+  "impact": {
+    "heading": "🌍 POPULARITY & ECONOMY",
+    "fan_base_and_regions": [
+      "Association football has an estimated global fan base of 5 billion people, with dominant popularity in Latin America, the Middle East, and Africa.",
+      "The sport is exceptionally popular among younger generations (ages 16-24) in countries such as India, Mexico, Russia, and the United States.",
+      "The FIFA World Cup records its highest awareness and popularity figures in Argentina, Brazil, Indonesia, Russia, and Spain."
+    ],
+    "economic_impact": [
+      "Major global club football events are estimated to generate up to USD 21.1 billion in global GDP, including USD 9.6 billion within the United States alone.",
+      "Broadcasting rights represent the largest revenue source for football clubs, supplemented by sponsorships, merchandise, and matchday income.",
+      "The NFL economic ecosystem is heavily influenced by media profit, sports betting, and fantasy football, which increase viewership and advertising priority.",
+      "Top clubs like FC Bayern Munich utilize advanced data platforms to create 'golden fan records' for personalized global marketing and commercial growth."
+    ]
+  }
+}
